@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Store | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">⌘</span>
+      <div>
+        <strong>Computer Store</strong>
+        <small>Inventory & Sales Management</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="index.html">Dashboard</a>
+      <a href="produk.html">Data Produk</a>
+      <a href="transaksi.html">Transaksi</a>
+      <a href="laporan.html">Laporan</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">SISTEM INFORMASI TOKO</p>
+        <h1>Dashboard</h1>
+        <p>Kelola persediaan dan penjualan perlengkapan komputer dengan mudah.</p>
+      </div>
+      <a class="button button-light" href="transaksi.html">＋ Transaksi Baru</a>
+    </section>
+    <section class="stats-grid">
+      <article class="stat-card">
+        <span class="stat-label">Total Produk</span>
+        <strong id="totalProduk">0</strong>
+        <span class="stat-note">Jenis barang terdaftar</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Total Stok</span>
+        <strong id="totalStok">0</strong>
+        <span class="stat-note">Unit tersedia</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Stok Menipis</span>
+        <strong id="stokMenipis">0</strong>
+        <span class="stat-note">Produk dengan stok ≤ 5</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Total Penjualan</span>
+        <strong id="totalPenjualan">Rp0</strong>
+        <span class="stat-note">Akumulasi transaksi</span>
+      </article>
+    </section>
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Produk dengan Stok Menipis</h2>
+          <p>Periksa produk yang perlu segera ditambah.</p>
+        </div>
+        <a href="produk.html" class="text-link">Kelola produk →</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Produk</th>
+              <th>Kategori</th>
+              <th>Stok</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="lowStockTable">
+
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Transaksi Terbaru</h2>
+          <p>Ringkasan transaksi penjualan terakhir.</p>
+        </div><a href="laporan.html" class="text-link">Lihat laporan →</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tanggal</th>
+              <th>Produk</th>
+              <th>Jumlah</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="recentTable">
+
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Computer Store Management · Proyek UAS Pemrograman Web 1</footer>
+  <script src="app.js"></script>
+</body>
+</html>

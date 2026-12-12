@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Store | Data Produk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">⌘</span>
+      <div><strong>Computer Store</strong>
+        <small>Inventory & Sales Management</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="mainNav">
+      <a href="index.html">Dashboard</a>
+      <a class="active" href="produk.html">Data Produk</a>
+      <a href="transaksi.html">Transaksi</a>
+      <a href="laporan.html">Laporan</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">PENGELOLAAN INVENTARIS</p>
+        <h1>Data Produk</h1>
+        <p>Tambah, ubah, cari, dan pantau persediaan perlengkapan komputer.</p>
+      </div>
+    </section>
+    <section class="content-grid">
+      <article class="panel form-panel">
+        <div class="panel-heading">
+          <div>
+            <h2 id="formTitle">Tambah Produk</h2>
+            <p>Lengkapi informasi produk di bawah ini.</p>
+          </div>
+        </div>
+        <form id="productForm">
+          <input type="hidden" id="productId">
+          <label for="namaProduk">Nama produk</label>
+          <input id="namaProduk" type="text" placeholder="Contoh: Keyboard Mechanical" required>
+          <label for="kategori">Kategori</label>
+          <select id="kategori" required>
+            <option value="">Pilih kategori</option>
+            <option>Aksesoris</option>
+            <option>Komponen PC</option>
+            <option>Perangkat Input</option>
+            <option>Perangkat Output</option>
+            <option>Penyimpanan</option>
+            <option>Jaringan</option>
+          </select>
+          <div class="two-col">
+            <div>
+              <label for="harga">Harga (Rp)</label>
+              <input id="harga" type="number" min="1" placeholder="150000" required>
+            </div>
+            <div>
+              <label for="stok">Stok</label>
+              <input id="stok" type="number" min="0" placeholder="10" required></div>
+            </div>
+          <div class="form-actions">
+            <button class="button" type="submit" id="saveProduct">Simpan Produk</button>
+            <button class="button button-muted" type="button" id="cancelEdit" hidden>Batal</button>
+          </div>
+          <p class="form-message" id="productMessage" aria-live="polite"></p>
+        </form>
+      </article>
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Daftar Produk</h2>
+            <p>Data inventaris toko saat ini.</p>
+          </div>
+          <span class="count-pill" id="productCount">0 produk</span>
+        </div>
+        <div class="search-row">
+          <input type="search" id="searchProduct" placeholder="Cari nama atau kategori produk...">
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nama Produk</th>
+                <th>Kategori</th>
+                <th>Harga</th>
+                <th>Stok</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="productTable">
+
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>© 2026 Computer Store Management · Proyek UAS Pemrograman Web 1</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="app.js"></script>
+</body>
+</html>

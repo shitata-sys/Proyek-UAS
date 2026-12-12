@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Store | Transaksi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">⌘</span>
+      <div><strong>Computer Store</strong>
+        <small>Inventory & Sales Management</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="mainNav">
+      <a href="index.html">Dashboard</a>
+      <a href="produk.html">Data Produk</a>
+      <a class="active" href="transaksi.html">Transaksi</a>
+      <a href="laporan.html">Laporan</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">PENJUALAN TOKO</p>
+        <h1>Transaksi Penjualan</h1>
+        <p>Catat pembelian pelanggan dan perbarui stok secara otomatis.</p>
+      </div>
+    </section>
+    <section class="content-grid transaction-grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Input Penjualan</h2>
+            <p>Masukkan data produk yang dibeli pelanggan.</p>
+          </div>
+        </div>
+        <form id="salesForm">
+          <label for="customerName">Nama pelanggan</label>
+          <input id="customerName" type="text" placeholder="Nama pelanggan" required>
+          <label for="salesProduct">Pilih produk</label>
+          <select id="salesProduct" required>
+            <option value="">Pilih produk</option>
+          </select>
+          <div class="two-col">
+            <div>
+              <label for="salesQty">Jumlah beli</label>
+              <input id="salesQty" type="number" min="1" value="1" required>
+            </div>
+            <div>
+              <label for="paymentMethod">Metode pembayaran</label>
+              <select id="paymentMethod">
+                <option>Tunai</option>
+                <option>Transfer</option>
+                <option>QRIS</option>
+              </select>
+            </div>
+          </div>
+          <div class="total-preview">
+            <span>Subtotal</span>
+            <strong id="subtotalPreview">Rp0</strong>
+          </div>
+          <button class="button button-full" type="submit">Simpan Transaksi</button>
+          <p class="form-message" id="salesMessage" aria-live="polite"></p>
+        </form>
+      </article>
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Informasi Transaksi</h2>
+            <p>Alur pencatatan penjualan.</p>
+          </div>
+        </div>
+        <div class="info-list">
+          <div class="info-item">
+            <span class="info-number">1</span>
+            <div>
+              <strong>Pilih produk</strong>
+              <p>Produk diambil dari data inventaris yang tersedia.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-number">2</span>
+            <div>
+              <strong>Masukkan jumlah</strong>
+              <p>Sistem memeriksa agar jumlah tidak melebihi stok.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-number">3</span>
+            <div><strong>Simpan transaksi</strong>
+              <p>Data penjualan dicatat dan stok produk dikurangi otomatis.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>© 2026 Computer Store Management · Proyek UAS Pemrograman Web 1</footer>
+  <script src="app.js"></script>
+</body>
+</html>

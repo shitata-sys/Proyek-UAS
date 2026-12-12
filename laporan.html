@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Store | Laporan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">⌘</span>
+      <div>
+        <strong>Computer Store</strong>
+        <small>Inventory & Sales Management</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="mainNav">
+      <a href="index.html">Dashboard</a>
+      <a href="produk.html">Data Produk</a>
+      <a href="transaksi.html">Transaksi</a>
+      <a class="active" href="laporan.html">Laporan</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-heading report-heading">
+      <div>
+        <p class="eyebrow">RINGKASAN BISNIS</p>
+        <h1>Laporan Penjualan</h1>
+        <p>Pantau transaksi dan total pendapatan toko.</p>
+      </div>
+      <button class="button button-outline" id="printReport">Cetak Laporan</button>
+    </section>
+    <section class="stats-grid report-stats">
+      <article class="stat-card">
+        <span class="stat-label">Jumlah Transaksi</span>
+        <strong id="reportCount">0</strong>
+        <span class="stat-note">Transaksi tercatat</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Unit Terjual</span>
+        <strong id="unitsSold">0</strong>
+        <span class="stat-note">Total barang terjual</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Pendapatan</span>
+        <strong id="revenue">Rp0</strong>
+        <span class="stat-note">Total seluruh penjualan</span>
+      </article>
+    </section>
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Riwayat Transaksi</h2>
+          <p>Daftar penjualan yang telah disimpan.</p>
+        </div>
+        <button class="button button-danger button-small" id="clearTransactions">Hapus Riwayat</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Tanggal</th>
+              <th>Pelanggan</th>
+              <th>Produk</th>
+              <th>Jumlah</th>
+              <th>Pembayaran</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="reportTable">
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Computer Store Management · Proyek UAS Pemrograman Web 1</footer>
+  <script src="app.js"></script>
+</body>
+</html>
